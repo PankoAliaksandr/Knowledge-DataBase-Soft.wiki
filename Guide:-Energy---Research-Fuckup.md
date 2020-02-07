@@ -25,3 +25,14 @@ However, the influence sometimes is not obvious:
 6. Food (significantly) effects the energy. The content acording to my research does not play significant role, however it is imoprtant how much you eat. Recomendation: eat whatever you think healthy is, but eat just less and more frequently.
 7. Weather (significantly) influence the energy in a way that sunny weather makes you a bit happier giving you more energy. Of cource it depends on how big exposure you have to a weather (ex. office VS outside). But you need to use this weather correctly: go ourside for a 30 min
 8. Rest during the work (super significant effect). Remember you MUST rest BEFORE you feel that you NEED a rest.
+
+
+# Research Fuckup
+This project showed me how important to measure the data unbiased. I collected to data the in the end executed a multivariable linear regression. However, the results were obviously biased, since my internal understanding significantly differed from the results.
+
+My mistakes:
+1. Wrong time of collecting the data (I did it in the morning -> sport, food observations were biased). Moreover, it does not reflect the whole day, but only the first several hours...
+2. Come up with the right scale: inifially I used 1-10 scoring. It was totally useless, since this system created the source of errors. Too many options. Bad, OK, Great - is almost everythime enough
+3. Sleep, Sex, Coffee and Sport all they influence more than just one single day, moreover the effect sometimes comes with latency. It was important to measure data without any breaks. I didn't manage this correctly.
+
+In the end: the data and final regression were not reliable, but my actual observation let me know the answer anyway. Do research!
