@@ -17,4 +17,9 @@
    * Lesson 4: "Hard skills are more important than soft skills in the beginning of your carreer"
    * Lesson 5: "You cannot keep people together without some common goal or projects"
    * Lesson 6: "You need to investigate framework where you are". I finished TOP Belarussian programming program, but did not pay enough attention to opportunities in from of me. That is why I think I took around 50% from BSU.
-4. In the end of university I continued working as a porgrammer, however, after the first half of a year I made a decision to close my last business and to emigrate to Austria. I just fee
+4. In the end of university I continued working as a porgrammer, however, after the first half of a year I made a decision to close my last business and to emigrate to Austria. I just felt that I do not fit to Belarusian society and was not satisfying with what I was doing. There were several reasons for that. I passed English test and was enrolled to 2 universities WU and WQU. That time I made one more choice to shift to data science in finance area. 
+   * Lesson 7: "Do not afraid to change what you do not like"
+   * Lesson 8: "Try everytime to build on top of your experience and skills. Do not select randomly"
+   * Lesson 9: "You must precisely define your goal" In my case it was Quantitative Analyst position, since this position unites Maths, Programming and Finance and is extremely interesting for me.
+5. I moved in Switzerland from Austria imediately when this opportunity comes.
+   * Lesson 10: "Invest long. Think about prospects"
