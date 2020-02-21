@@ -6,4 +6,15 @@
    * Frankly speaking, this choice was not 100% conscious that time. I did not realize the big picture. But I liked these 2 more than alternatives.
    * Lesson 2: "Be smart to pick right area (ex. in my case not profi sport) and than follow your passion (Physics VS Biology)"
    * Result: I started to study on the best Maths and Programming program in Belarus
-3. 
+3. From the first year of education I started to read self-development books and realized that I want to become an entrepreneur.
+   * Comparing business ideas and programming I had no doubt that business is much more interesting, so I tried 4 times to start a small business:
+        * Math tutor for pupils
+        * Computer secvice specialist
+        * Trampolines for children
+        * Speed dating
+   * After quite a while I realized that I developed incredible soft skills, but hard skills were still weak
+   * Lesson 3: "Books are great for motivation and may be **some** new ideas, but no more"
+   * Lesson 4: "Hard skills are more important than soft skills in the beginning of your carreer"
+   * Lesson 5: "You cannot keep people together without some common goal or projects"
+   * Lesson 6: "You need to investigate framework where you are". I finished TOP Belarussian programming program, but did not pay enough attention to opportunities in from of me. That is why I think I took around 50% from BSU.
+4. In the end of university I continued working as a porgrammer, however, after the first half of a year I made a decision to close my last business and to emigrate to Austria. I just fee
