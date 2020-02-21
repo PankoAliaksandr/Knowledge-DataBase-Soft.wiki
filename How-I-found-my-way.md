@@ -4,6 +4,6 @@
 2. I decided to focuse on Maths and Physiscs. This choise was done since my school had better education oportunities for these 2 subjects. 
    * Lesson 1: "Do best what you can with what you have"
    * Frankly speaking, this choice was not 100% conscious that time. I did not realize the big picture. But I liked these 2 more than alternatives.
-   * Lesson 2: "Be smart to pick right area (ex. in my case not profi sport) and than follow your passion (Physics VS Biology"
+   * Lesson 2: "Be smart to pick right area (ex. in my case not profi sport) and than follow your passion (Physics VS Biology)"
    * Result: I started to study on the best Maths and Programming program in Belarus
 3. 
