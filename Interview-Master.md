@@ -16,3 +16,4 @@ R - result
 1. Must be YES! (otherwise you are not prepared and indifferent)
 2. Show that you are interested and involved in this field. 
 3. All the time you are talking search for someting that you would like to know in more details.
+4. Do not talk only about money are career prospects
