@@ -30,6 +30,6 @@ If you see a great CV with many different skills (especially hard skills) you in
 3. Equities: Discounted Dividends Model (Asset Pricing), (Fundamental Analysis with Bloomberg: PE,BM, EBITDA etc.)
 4. Fixed Income: Duration, Maturity, Central Banks, Discounting (Asset Pricing)
 5. Derivatives: Forwards, FX FRA, Futures, FX Swaps, CDS (insurance), Options. Pricing based on APT, Binomial Trees, Black-Scholes
-6. Statistical Analysis + Econometrics: Linear Regression, AR, MA, ARMA, ARIMA, ARCH, GARCH, VAR, ACF and PACF, VECM, , Normality Tests
+6. Statistical Analysis + Econometrics: Linear Regression, AR, MA, ARMA, ARIMA, ARCH, GARCH, VAR, ACF and PACF, VECM, Normality Tests
 7. CAPM Model 
 
