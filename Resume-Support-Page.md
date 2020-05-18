@@ -2,6 +2,7 @@
 If you see a great CV with many different skills (especially hard skills) you instantly have a question: "Is it truth or just a fake?" My CV looks really strong and I need to explain, how I got these skills.
 
 # CV explanation
+![CV](https://github.com/PankoAliaksandr/Knowledge-DataBase-Soft/blob/master/CV.png)
 ## Programming skills:
 1. I have been already working with programming for 10 years: [BSU, AK, Lever]: 5Y + [Lever, WQU] 2.5Y + [WU,WQU,RBI,IQAM] 2Y + [Suva] 0.5Y
 2. R language: [WU,IQAM,RBI, WQU]  -> 3Y
