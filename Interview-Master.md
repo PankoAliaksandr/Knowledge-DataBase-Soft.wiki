@@ -13,6 +13,7 @@ R - result
 3. Focuse on showing how would you add value to the company and which results are can you deliver if you are working for a this company for a 5 years
 
 I would like to become a professional investor with deep and detailed understanding of financial market instruments, processes and businesses. 
+
     * Step 1: (1 year) structure all my knowledge and start doing CFA.
     * Step 2: Develop a risk management system and algorithmic trading
     * Step 3: Get additional knowledge in blockchain and digital assets area
