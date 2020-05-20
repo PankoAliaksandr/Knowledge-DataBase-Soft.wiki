@@ -42,11 +42,37 @@ Here I would like to collect very short descriptions of my projects. This is don
    *
 * Investment Strategies:
    * Berkshire [repo](https://github.com/PankoAliaksandr/Project-WU-Berkshire-Hathaway)
-   *
+   * Social Responsible Investing
+   * Trend analysis using an M day Moving average.
 * Modeling:
-   * VECM representation, Augmented Dicky-Fuller test, Test for Cointegration Relationship [repo] (https://github.com/PankoAliaksandr/Project-WU-VECM-representation-)
+   * VECM representation, Augmented Dicky-Fuller test, Test for Cointegration Relationship [repo](https://github.com/PankoAliaksandr/Project-WU-VECM-representation-)
    * VAR, unit root test, prediction [repo](https://github.com/PankoAliaksandr/Project-WU-TS_analysis_VAR)
-   * Granger causality, feedback causality, augmented test, ACF and PACF, white noize [repo] (https://github.com/PankoAliaksandr/Project-WU-TS_analysis_AR_model)
-   * Linear regression: [repo] (https://github.com/PankoAliaksandr/Project-WU-Linear_Regression_Houses_Detailed)
+   * Granger causality, feedback causality, augmented test, ACF and PACF, white noize [repo](https://github.com/PankoAliaksandr/Project-WU-TS_analysis_AR_model)
+   * Linear regression: [repo](https://github.com/PankoAliaksandr/Project-WU-Linear_Regression_Houses_Detailed)
    * 
+* Asset Pricing:
+   * fair spread calculation
+   * 
+* Fundamental Analysis:
+   * Boing [repo](https://github.com/PankoAliaksandr/Project-WU-CorpFin_Boing)
+   * examining the South African Economic and Social Renaissance. Theoretical
+
+* Factor Analysis:
+   * Fama-MacBeth (1973) Risk Factors premia calculation [repo](https://github.com/PankoAliaksandr/Project-WU_Fama-MacBeth)
+   *
+   *
+   *
+* Blockchain:
+   * Theoretical Blockchain Research Study
+* Machine Learning
+   * PCA
+   * Feature Selection and Engineering
+   * Modeling and Strategy Development
+   * Time series analysis using cython loops library and other statistical techniques
+   * K-Means inplementation
+   * Linear Discriminant Analysis (LDA), Principal Component Analysis (PCA)
+   * OLS implementation with different ML libraries
+
+* Simulations:
+   * Monte Carlo Integration and Markov Chains. Theoretical
 
