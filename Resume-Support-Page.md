@@ -39,29 +39,53 @@ Here I would like to collect very short descriptions of my projects. This is don
    * with Risk Contribution [repo](https://github.com/PankoAliaksandr/Project--APS--Portfolio-Oprimization-with-Risk-Contributions)
    * Black-Litterman [repo](https://github.com/PankoAliaksandr/Project-WU-Black_Litterman), [repo](https://github.com/PankoAliaksandr/Project-WU-Black-Litterman)
    * Markowitz [repo](https://github.com/PankoAliaksandr/Project-WU-Black-Litterman)
-   *
+   * Barroso Santa-Clara (currencies)
+   * Hierarchical Risk Parity portfolio optimization VS Minimum Variance optimization
 * Investment Strategies:
    * Berkshire [repo](https://github.com/PankoAliaksandr/Project-WU-Berkshire-Hathaway)
    * Social Responsible Investing
    * Trend analysis using an M day Moving average.
+   * Trading Strategy based on frictionless trading.
+   * Trading Strategy based on MA oscillator and Bollinger Band
+   * DEMA Trading Strategy with market analysis
+   * Find maximum drawdown, MA trading strategy implementation, Lake Ratio & Gain to Pain ratio
+   * Moving Average Convergence Divergence (MACD) based trading strategy DJTA & DJIA
+   * Cary trade
 * Modeling:
    * VECM representation, Augmented Dicky-Fuller test, Test for Cointegration Relationship [repo](https://github.com/PankoAliaksandr/Project-WU-VECM-representation-)
    * VAR, unit root test, prediction [repo](https://github.com/PankoAliaksandr/Project-WU-TS_analysis_VAR)
    * Granger causality, feedback causality, augmented test, ACF and PACF, white noize [repo](https://github.com/PankoAliaksandr/Project-WU-TS_analysis_AR_model)
    * Linear regression: [repo](https://github.com/PankoAliaksandr/Project-WU-Linear_Regression_Houses_Detailed)
-   * 
+   * vasicek, cox ingersoll ross, rendleman bartter model, brennan schwartz models
+   * ARIMA
+   * ARMA model implementation and prediction of in Commodity Market
+   * CAPM 
+   * Fit a quadratic line through the data points.
+   * Modeling with Decision Trees
+   * Predicting a Stock Price using a Genetic Algorithm
+   * FAST FOURIER TRANSFORM ALGORITHM
+   * Forcast a stock price using random walk equation with parameter from normal and uniform distribution. Compare these 2 cases
+   * exp. smoothing and OLS to forecast stock prices
+   * VaR Quantifying the Maximum Expected Loss
 * Asset Pricing:
    * fair spread calculation
-   * 
+   * Dividend Discount Model, Single-Index Pricing Model, The Black-Scholes Model
+   * Implied Volatility
 * Fundamental Analysis:
    * Boing [repo](https://github.com/PankoAliaksandr/Project-WU-CorpFin_Boing)
    * examining the South African Economic and Social Renaissance. Theoretical
+   * Stocks Performance comparison (basic characteristics)
+   * Analyse Trend and Cicle part in GDP data
+   * How Do Markets React to Republicans and Democrats?
+   * Check common assumptions for stock returns
+   * macroeconomic factors infuence on FX evolution
+   * forward rates and yields as excess bonds returns predictors
+   * dividend event stydy: does dividend payments period gives extra returns
+   * Federal Open Market Committee (FOMC) Meeting influence on returs
 
 * Factor Analysis:
    * Fama-MacBeth (1973) Risk Factors premia calculation [repo](https://github.com/PankoAliaksandr/Project-WU_Fama-MacBeth)
-   *
-   *
-   *
+   * Factor analysis with ESG scores
 * Blockchain:
    * Theoretical Blockchain Research Study
 * Machine Learning
@@ -72,7 +96,16 @@ Here I would like to collect very short descriptions of my projects. This is don
    * K-Means inplementation
    * Linear Discriminant Analysis (LDA), Principal Component Analysis (PCA)
    * OLS implementation with different ML libraries
+   * Stock price forecast using Neuroal Network
 
 * Simulations:
    * Monte Carlo Integration and Markov Chains. Theoretical
+   * simultaneous game
+
+* Hypothesis Testing:
+   * t.test 
+   * white noize
+   * Augmented Dicky-Fuller test
+   * test for cointegration
+   * significance tests
 
