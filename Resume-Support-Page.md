@@ -33,3 +33,20 @@ If you see a great CV with many different skills (especially hard skills) you in
 6. Statistical Analysis + Econometrics: Linear Regression, AR, MA, ARMA, ARIMA, ARCH, GARCH, VAR, ACF and PACF, VECM, Normality Tests
 7. CAPM Model 
 
+# List of Keywords based on my projects:
+Here I would like to collect very short descriptions of my projects. This is done in the following way: each keyword should be connected to projects (where this technology was used)
+* Portfolio Optimization
+   * with Risk Contribution [repo](https://github.com/PankoAliaksandr/Project--APS--Portfolio-Oprimization-with-Risk-Contributions)
+   * Black-Litterman [repo](https://github.com/PankoAliaksandr/Project-WU-Black_Litterman), [repo](https://github.com/PankoAliaksandr/Project-WU-Black-Litterman)
+   * Markowitz [repo](https://github.com/PankoAliaksandr/Project-WU-Black-Litterman)
+   *
+* Investment Strategies:
+   * Berkshire [repo](https://github.com/PankoAliaksandr/Project-WU-Berkshire-Hathaway)
+   *
+* Modeling:
+   * VECM representation, Augmented Dicky-Fuller test, Test for Cointegration Relationship [repo] (https://github.com/PankoAliaksandr/Project-WU-VECM-representation-)
+   * VAR, unit root test, prediction [repo](https://github.com/PankoAliaksandr/Project-WU-TS_analysis_VAR)
+   * Granger causality, feedback causality, augmented test, ACF and PACF, white noize [repo] (https://github.com/PankoAliaksandr/Project-WU-TS_analysis_AR_model)
+   * Linear regression: [repo] (https://github.com/PankoAliaksandr/Project-WU-Linear_Regression_Houses_Detailed)
+   * 
+
