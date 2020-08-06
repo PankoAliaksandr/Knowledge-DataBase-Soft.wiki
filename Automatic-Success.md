@@ -5,8 +5,9 @@
 2. Keep energy high
 3. No fear to risk
 
-## Explanation
-### Type of success
+# Explanation
+## Part 1: Prove that I need success to become happy
+###  Type of success
 There are 4 possibilities for a person to be:
 1. **Successful & Happy** (this page about this one)
 2. Unsuccessful & Happy (drugs, computer games, TV can make a person happy at least for some years...)
@@ -60,3 +61,13 @@ Case 3: Working really hard you risk more, because in this case the chance not b
 
 ### Resume: How to be successful?
 * You need to develop a self-education strategy, which makes you valuable and invest a lot of time in it. Additionally, "get-things-done skill" is mandatory.
+
+### Resume: Type of success
+So, I am on h-h track, this means that for me there is the only one way, namely, to become highly compensated, what is actually equivalent to become successful.
+
+## Part 2: 2 parts of the success
+* As was mentioned before, to become successful, I need to create efficient **self-education scheme (ses)** and show super performance.
+* There is a conflict here: on short run your performance will be better if you use already known technologies, however, on long run it is sub-optimal strategy.
+* The optimal ses implies constant skills development. Everyday I need to improve my problem solving skills (tools, approaches, speed).
+* This also means that I should not execute repetitive tasks if I already know how to do it efficiently (it is just time wasting). In this case **patterns** and **automation** must be used.
+* Curiosity, knowledge database, programming skills and strong analytical mind are required at this point
