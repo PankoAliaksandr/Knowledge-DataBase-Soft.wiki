@@ -71,3 +71,4 @@ So, I am on h-h track, this means that for me there is the only one way, namely,
 * The optimal ses implies constant skills development. Everyday I need to improve my problem solving skills (tools, approaches, speed).
 * This also means that I should not execute repetitive tasks if I already know how to do it efficiently (it is just time wasting). In this case **patterns** and **automation** must be used.
 * Curiosity, knowledge database, programming skills and strong analytical mind are required at this point
+* You still need to pick the area and to set goals of your ses (which knowledge you need)
