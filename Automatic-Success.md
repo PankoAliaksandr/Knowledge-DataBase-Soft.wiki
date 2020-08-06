@@ -22,4 +22,41 @@ SH person is one whos acievements are widely respected and appreciated (S) and w
 There are 2 ways:
 1. To live in "virtual" reality (like in "matrix": computer games, drugs, etc.)
 2. Make sure that what you actually receive is no worse that what you expected to get
-> sdfg
+
+* **Compensation** is what the life gives to you as a compensation for your effort (resourses[money,free time, etc], respect, girlfriend/boyfriend, etc.)
+* **Expectations** is what you think is fair compensation for your effort
+
+There are 3 theoretically possible ways to be happy:
+1. Very low expectations - Any compensation
+2. Average expectations - Average/High compensation
+3. High expectations - High compensation
+
+There is one important rule(1):
+"As soon as you know that it can be significanlty better, you cannot just forget this knowledge"
+
+Case 1: practically possible, only when your effort is insignificant (very low) and your basic requirements are still satisfied. Additionally, there should be no people leaving much better life in your surroundings otherwise your expectations become higher. Examples: tribes, people who receiving government support, monks. This life is undesirable for majority, because of rule (1)
+
+Case 2: 
+This case is achievable in a)kommunist-type (flat) societies and b)if you do not want to have better life than on average c)if you can avoid hard work
+(work in a company with flexible working hours, long vacation, great team members, management, ok salary and interesting and fairly not exhausting job)
+
+Case 3: Working really hard you risk more, because in this case the chance not being compensated high enough is significantly higher, however, this is the only one choice for people with strongly developed brain. Fairly intelligent people cannot be happy with option 1 and 2, because they have ambitions and ideas, which cannot be implemented without having many resourses (become successful)
+
+### Resume: How to become happy?
+* There are 2 realistic ways: average-average(a-a) and high-high(h-h)
+* Some people cannot stop on a-a and have to take h-h, otherwise they will not be satisfied and consistent with themselves
+* on a-a way it is important to remember not to envy to h-h guys(since it's fair, they work much more)
+* on h-h track it's important to remember that before you get a lot you need to work a lot (be patient)
+
+### How to be successful?
+* To become successful one need to add significant value
+* Your effort is valuable if it cannot be easily reproduced by any average person
+* To become highly valuable you need to produce relatively "unique"
+* To produce relatively "unique" result you need to have advanced knowledge and skills (know how) and by productive (get things actually done)
+* To be productive you need to deliver many human-hours of work (self or employing others)
+* To have advanced knowledge and skills you need to develope it investing much time and applying efficient strategy
+* To invest much time you need to love what you are doing or suffer a lot (does not make any sense!)
+* Efficient strategy is one which efficiently finds, analyses and stores information (system vision and analytical skills are required)
+
+### Resume: How to be successful?
+* You need to develop a self-education strategy, which makes you valuable and invest a lot of time in it. Additionally, "get-things-done skill" is mandatory.
