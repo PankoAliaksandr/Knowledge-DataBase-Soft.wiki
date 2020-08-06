@@ -72,3 +72,45 @@ So, I am on h-h track, this means that for me there is the only one way, namely,
 * This also means that I should not execute repetitive tasks if I already know how to do it efficiently (it is just time wasting). In this case **patterns** and **automation** must be used.
 * Curiosity, knowledge database, programming skills and strong analytical mind are required at this point
 * You still need to pick the area and to set goals of your ses (which knowledge you need)
+* To set goals correctly, and prioritize chosen goals you need to develop your framework knowledge
+
+## Framework knowledge approach: if you know the framework and yourself prioritization and goas settings are super easy.
+* Framework means we need to define the borders of our space (our playground). You need only relevant knowledge.
+* The idea of this approach is to be fockused on discovering the real rules of the game and causality (connections, reasons and results)
+* The quality of your targets and prioritization are determined by your knowledge of causality relationships within the framework
+* The diffuculty in goals picking and prioritization comes from uncertainty of the final outcome.
+* As soon as you exactly know the outputs it is failry easy to conclude which one is better.
+* You need to understand which factors influence the most in your framework and how to deal with these factors. 
+* You need to know yourself, your professional area, location, how to deal with other people etc.
+
+## Curiosiry and self experience reflection is the key
+* Use **WHY?** method
+* Try new things
+* Analyse your experience
+* Save the results in knowledge database
+* Don't afraid to do unknown things
+
+## Energy is one of the most important factors:
+* sex
+* sport
+* victories (constantly set a challenge for you)
+
+## Menthal diet
+* Very simple rule: "do not fill your brain with useless information!" 
+* No TV,computer games, stupid reading, unrelevant news, boolshit chatting etc.
+* Let your brain to analyze interesting and useful information
+* Moreover, the brain needs something to analyse and if you do not let it "eat" shit it will produce genious ideas and projects to analyse. Or at least systemizes all the data inside your head.
+
+## Momentum Principle
+* It is much easier to continue the action that to start it
+* With time going the same effort adds much more value (Normally 1 hour of your job costs much more after 10 years in a company)
+* Use it or loose it! You cannot just put something aside, if you stop you degradate
+* If you feel that you are slow take actions, change something to be fast! You need to feel that your are fast!
+
+## Depression & Powerless
+* This state is a progressive disease. You cannot ignore it, since it become even worse everyday.
+* There are 2 ways to figt this: biological with power of will and medicine (drugs).
+* The answer: you need just to do something even if you do not want to do it. It getting better while doing
+
+## Nirvana is a state of being an animal
+* Do not try to avoid thoughts, you are human! Monks who are trying to get to nirvana without any thoughts are thying to become an animal...
