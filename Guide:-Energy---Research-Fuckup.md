@@ -36,3 +36,7 @@ My mistakes:
 3. Sleep, Sex, Coffee and Sport all they influence more than just one single day, moreover the effect sometimes comes with latency. It was important to measure data without any breaks. I didn't manage this correctly.
 
 In the end: the data and final regression were not reliable, but my actual observation let me know the answer anyway. Do research!
+
+Some observations:
+1. You have much more energy without coffee (on the long run) do not dring it every day it is dead end activity
+2. Make sure you the quality of your sleep is good enough (quality is more important than number of hours)
