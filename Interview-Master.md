@@ -2,6 +2,7 @@
 S - situation
 A - action
 R - result
+E - evaluation
 
 # Salary negotiation:
 1. Use Range (not a single number)
