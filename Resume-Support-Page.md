@@ -198,5 +198,8 @@ That was exactly experience I was looking for! The job was perfect: programming,
 * I developed programming skills, mastering R package creation, R Shiny applications development doing team code review and documentation implementing best practices in our solution.
 * Refreshing of my C# knowledge was also very useful
 * Working with MS SQL Server I also made a breakthrough in my data base skills. (scalar/table-valued functions, stored procedures etc.)
-* Optimization problems
+* Portfolio optimization with Risk Contribution methodology
 * Here a also get experience working with Bloomberg terminal.
+
+# Personality
+
