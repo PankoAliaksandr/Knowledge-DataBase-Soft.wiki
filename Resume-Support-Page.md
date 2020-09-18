@@ -202,6 +202,7 @@ That was exactly experience I was looking for! The job was perfect: programming,
 * Here a also get experience working with Bloomberg terminal.
 
 # Personality
+## Future views
 I would like to become a professional investor with deep and detailed understanding of financial market instruments, processes and businesses. 
 
     * Step 1: (1 year) structure all my knowledge and start doing CFA.
@@ -210,18 +211,18 @@ I would like to become a professional investor with deep and detailed understand
     * Step 4: Distribute my financial knowledge with the world/team, writing couple of publications and creating some kind of education platform. I believe people must know more about finance to make better financial decissions. Financial market increases overall world efficiency and I like it!
     * Step 5: Check SRI area more precisely.
 
-# My mission
+## My mission
 1. Increase overall efficiency. Financial market makes it perfetly!
 2. Help great people to make our world a better place. Investment is the most efficient tool for this.
 3. Educate people to create more "great" people
 
-# Strong sides:
+## Strong sides:
 1. Responsibility, Reliability and Independency at work (If I promised to do smth, you can just forget about it)
 2. Planning and high quality of result (after me nothing should be redone)
 3. Aimed at contribution and sharing (I document all my activities and share knowledge with colleagues, try to educate and help people)
 4. I am a quick learner (hard work + curiosity + background)
 
-# Weak sides:
+## Weak sides:
 1. I need to see the final result and to complete projects until the end ( that is why I do not work anymore for outsource companies)
 2. I have some boss and team expectations:
    * Hard-working (not lazy)
