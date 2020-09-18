@@ -55,10 +55,10 @@ Here I would like to collect very short descriptions of my projects. This is don
    * Black-Litterman [repo](https://github.com/PankoAliaksandr/Project-WU-Black_Litterman), [repo](https://github.com/PankoAliaksandr/Project-WU-Black-Litterman)
    * Markowitz [repo](https://github.com/PankoAliaksandr/Project-WU-Black-Litterman)
    * Barroso Santa-Clara (currencies)
-   * Hierarchical Risk Parity portfolio optimization VS Minimum Variance optimization
+   * Hierarchical Risk Parity portfolio optimization VS Minimum Variance optimization [repo](https://github.com/PankoAliaksandr/Master-Thesis-WU)
 * Investment Strategies:
    * Berkshire [repo](https://github.com/PankoAliaksandr/Project-WU-Berkshire-Hathaway)
-   * Social Responsible Investing
+   * Social Responsible Investing [repo](https://github.com/PankoAliaksandr/Master-Thesis-WQU)
    * Trend analysis using an M day Moving average.
    * Trading Strategy based on frictionless trading.
    * Trading Strategy based on MA oscillator and Bollinger Band
@@ -81,7 +81,7 @@ Here I would like to collect very short descriptions of my projects. This is don
    * FAST FOURIER TRANSFORM ALGORITHM
    * Forcast a stock price using random walk equation with parameter from normal and uniform distribution. Compare these 2 cases
    * exp. smoothing and OLS to forecast stock prices
-   * VaR Quantifying the Maximum Expected Loss
+   * VaR Quantifying the Maximum Expected Loss [doc](https://github.com/PankoAliaksandr/UBS-Quantitative-Risk-Model-Developer-Test-Task/blob/master/Aliaksandr_Panko_Assignment.pdf)
 * Asset Pricing:
    * fair spread calculation
    * Dividend Discount Model, Single-Index Pricing Model, The Black-Scholes Model
