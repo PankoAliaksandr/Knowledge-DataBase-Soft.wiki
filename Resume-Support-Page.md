@@ -22,10 +22,9 @@ If you see a great CV with many different skills (especially hard skills) you in
 
 ## Real examples of "clean, reliable and perfectly documented code"
 1. LeverX the highest (SAP) standards in programming industry
-2. 2 masters, IQAM project, 2 Suva projects etc. on github
+2. 10 years of programming experience in different languages
 
 ![R code example](https://github.com/PankoAliaksandr/Knowledge-DataBase-Soft/blob/master/RCodeExample.PNG)
-
 
 ## Analytical Skills
 1. WU: Factor, TS, Fundamental, Statistical  Analysis, Investment Strategies, Econometrics, Financial Modeling, Portfoli Optimization, Asset Pricing, Equities, Derivatives, Fixed Income, Backtesting
@@ -33,6 +32,12 @@ If you see a great CV with many different skills (especially hard skills) you in
 3. IQAM: Factor, Statistical Analysis, Investment Strategies, Backtesting, ESG, Fixed Income, Equities
 4. RBI: TS Analysis, Financial Modeling, Backtesting
 5. Suva: Portfolio Optimization, Bloomberg Terminal, Equities, Fixed Income, Derivatives + Bloomberg courses
+
+## Real examples of "accurate, consistent, research based and clearly explained analysis"
+1. 2 masters + 1 specialist projects, RBI reporting automation, IQAM project, 2 Suva projects etc. (see github)
+2. Links to the projects: [WU master thesis](https://github.com/PankoAliaksandr/Master-Thesis-WU/blob/master/Aliaksandr_Panko_Master_Thesis.pdf), [WQU master thesis](https://github.com/PankoAliaksandr/Master-Thesis-WQU/blob/master/Panko_Yakimchyk_Final.pdf), [Suva project documentation](https://github.com/PankoAliaksandr/RiskContributionPackage/blob/master/The%20Project%20Documentation.pdf)
+
+![A documentation example](https://github.com/PankoAliaksandr/Knowledge-DataBase-Soft/blob/master/DocumentaionExample.png)
 
 ### What exactly?
 1. Portfolio Optimization: Markowitz Mean-Variance, Min Variance, Hierarchical Parity, Target Risk Contribution, Black-Litterman
