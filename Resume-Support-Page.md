@@ -130,3 +130,31 @@ Here I would like to collect very short descriptions of my projects. This is don
 
 ![hard skills](https://github.com/PankoAliaksandr/Self-Presentation/blob/master/HardSkills.PNG) 
 ![soft skills](https://github.com/PankoAliaksandr/Self-Presentation/blob/master/SoftSkills.png)
+
+
+## Education & Work Experience: What I actually got out of that on the each stage
+### BSU (Applied Mathematics and Computer Science)
+* build strong programming foundament from a very low level to OOP concepts, algorithms and patterns. (example: Assembler programming)
+* developed mathematical thinking and created solid background in the most difficult mathematical areas. (quantitative computing methods with diffirantial equations)
+* develop abstraction thinking (Functional Analysis)
+* After this program I was not afraid of anything. I knew that it just could not be worse :)
+This, together with work experience allowed me to be among the top students in WU and WQU, combining education with a job.
+
+### WU (Quantitative Finance) and WQU (Financial Engineering)
+* Both programs were a perfect complement for my BSU program with focus on mathematical applications in finance, banking and investment.
+* I significantly develop my knowledge in econometrics, statistics, modeling, optimization and research.
+* Build a background in finance, including financial markets and instrument, accounting, fundamental analysis, investment strategies and portfolio management.
+* Developend R and Python programming skills.
+These master's programs allowed me to get clear view on how I can apply my maths and programming skills to financial area, significantly increasing my motivation to grow in this field.
+
+### AtlantConsult
+* My first job made it clear for me how powerfull programming is. 
+* I was amazed by the idea that using programming one can automate a workflow, saving so much time and reducing the amount of boring and inefficient work.
+* Working with SAP products as a consultant I got deep understanding of how to translate business requirements into programming tasks. 
+* Moreover, I realized how important to be able to speak "client/business" language (e.g. in presentations)
+* Furthermore, SAP products showed me what the high-quality product looks like.
+
+This role lead me to an idea that I want to be a one, who automates the world. I received increadible motivation to develop myself in programming direction.
+
+### LeverX
+* Switching to programming role I was able to unleash my programming skills and got myself huge acceleration as a programmer
