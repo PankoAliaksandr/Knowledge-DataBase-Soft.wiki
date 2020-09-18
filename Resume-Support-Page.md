@@ -125,4 +125,8 @@ Here I would like to collect very short descriptions of my projects. This is don
    * significance tests
 
 ## Self-education proof
+* Constant self education is a part of my life. To keep all the knowledge active a have created knowledge data bases for soft and hard skills.
+* This looks like so:
+
 ![hard skills](https://github.com/PankoAliaksandr/Self-Presentation/blob/master/HardSkills.PNG) 
+![soft skills](https://github.com/PankoAliaksandr/Self-Presentation/blob/master/SoftSkills.png)
