@@ -124,3 +124,5 @@ Here I would like to collect very short descriptions of my projects. This is don
    * test for cointegration
    * significance tests
 
+## Self-education proof
+![hard skills](https://github.com/PankoAliaksandr/Self-Presentation/blob/master/HardSkills.PNG) 
