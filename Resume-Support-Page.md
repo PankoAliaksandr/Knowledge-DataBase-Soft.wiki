@@ -266,11 +266,11 @@ Examples:
 4. I just enjoy presentations.
 
 ## Future views
-I would like to become a professional investor with deep and detailed understanding of financial market instruments, processes and businesses. 
+I would like to become a professional investor with deep and detailed understanding of financial market instruments, processes and businesses. As the first and the most important step, risk management topic should be mastered in the smallest details. 
 
     * Step 1: (1 year) structure all my knowledge and start doing CFA.
-    * Step 2: Develop a risk management system and algorithmic trading
-    * Step 3: Get additional knowledge in blockchain and digital assets area
+    * Step 2: Get deeper knowledge of risk management best practices in the best financial institutions (become an expect in the area)
+    * Step 3: Get additional knowledge in blockchain and digital assets area, system and algorithmic trading.
     * Step 4: Distribute my financial knowledge with the world/team, writing couple of publications and creating some kind of education platform. I believe people must know more about finance to make better financial decissions. Financial market increases overall world efficiency and I like it!
     * Step 5: Check SRI area more precisely.
 
