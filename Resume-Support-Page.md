@@ -275,10 +275,9 @@ I would like to become a professional investor with deep and detailed understand
     * Step 5: Check SRI area more precisely.
 
 ## My mission
-1. Increase overall efficiency. Financial market makes it perfetly!
-2. Help great people to make our world a better place. Investment is the most efficient tool for this.
-3. Educate people to create more "great" people
-
+1. Increase overall efficiency. Automation and work in financial industry fit perfetly! Idealy, financial market reallocates the money in a way that only the most efficient companies survive.
+2. Help great people to make our world a better place. Complicated challenging projects this is where I can add the most value.
+3. Educate people to create more "great" people.
 
 ## Weak sides:
 1. I need to see the final result and to complete projects until the end ( that is why I do not work anymore for outsource companies)
@@ -288,3 +287,4 @@ I would like to become a professional investor with deep and detailed understand
    * Respectful (I like a flat structure and it is important for me to see the tolerance to my German language imperfection. this is 3rd language and I am still studing it)
    * Share knowledge and support each other. 
 3. I have to see prospects and must have development possibilities at work. I assume that a company also invest at least a bit in its employees (not just paying a salary)
+4. I can work intensively, independently or in a team, doing very complicated projects, but routine tasks kill my motivation very fast, making such tasks the most difficult and unpleasant for me.
