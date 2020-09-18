@@ -20,6 +20,13 @@ If you see a great CV with many different skills (especially hard skills) you in
 11. Git [All my projects], version control [Leverx, Suva]
 12. OOP, clean efficient code [BSU, Leverx, WQU, Suva]
 
+## Real examples of "clean, reliable and perfectly documented code"
+1. LeverX the highest (SAP) standards in programming industry
+2. 2 masters, IQAM project, 2 Suva projects etc. on github
+
+![R code example](https://github.com/PankoAliaksandr/Knowledge-DataBase-Soft/blob/master/RCodeExample.PNG)
+
+
 ## Analytical Skills
 1. WU: Factor, TS, Fundamental, Statistical  Analysis, Investment Strategies, Econometrics, Financial Modeling, Portfoli Optimization, Asset Pricing, Equities, Derivatives, Fixed Income, Backtesting
 2. WQU: Factor, TS, Fundamental, Statistical, Technical (+ self-education course)  Analysis, Investment Strategies, Econometrics, Financial Modeling, Portfoli Optimization, Asset Pricing, Equities, Derivatives, Fixed Income, Backtesting 
