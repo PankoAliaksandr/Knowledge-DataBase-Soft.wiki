@@ -157,4 +157,46 @@ These master's programs allowed me to get clear view on how I can apply my maths
 This role lead me to an idea that I want to be a one, who automates the world. I received increadible motivation to develop myself in programming direction.
 
 ### LeverX
-* Switching to programming role I was able to unleash my programming skills and got myself huge acceleration as a programmer
+* Switching to programming role I was able to unleash my programming skills and got myself huge acceleration as a programmer.
+* In my position I was able to work with top experts in automation products development area.
+* That was the time I absorbed top quality development standards wich were the core part of SAP environment.
+* More precisely, I mastered coding, testing and documentation creation processes, getting real world applications of OOP concepts and relative data bases.
+* The adoption of Agile ideas also made significant impact on my future professional life.
+* On the last project I was able to demonstrate my ability to work independently, being alone responsible for the considerable part of the project. 
+* Thanks to presentations and business commulication with German colleagues, my English was significantly developed during that time.
+* I realized that I do not like situations when I cannot complete a project, while I need to switch to another one, which is more urgent...
+
+On this step I clearly saw that programming wat I really need, what I love and what I can. I enjoyed automation products development and presentations. However, I realized that I cannot use all my potential, since the half of my knowledge (maths part) were not really applied. Moreover, in Belarus there were no possibility to work for a product owner company (not outsource one). Additionally, I wanted to get some more knowledge in financial area, which was, unfortunately, not developed. I decided to move to Europe and get additional education to finally combine mathematics, programming and finance.
+
+### Raiffeisen Bank International
+* Having my part-time internship, I get initial work experience in financial sector.
+* Knowing that the industry requires Quantitative Analysts (who I will supposed to become after the graduation) helped me a lot supporting my motivation to study as good as possible.
+* I was happy to apply data science knowledge and R, Python, VBA and SQL skills to automate huge amount of reporting activities in 2 my teams.
+* I got familiar with reporting, balance sheet operations, credit risks, stress tests, modeling and backtesting. (Kamakura Risk Manager (KRM) product)
+* I was be able to prove my proactivity bringing several ideas how to improve workflow and automate reporting activities.
+* The implementation of my ideas was also done by me alone, developing further my ability to complete projects in a timely manner with high quality.
+* I was the first one who brought the problem of poor documentation (or lack of documentation at all) to the table. When I left the companny all teams processes where perfectly documented by me.
+
+This position showed me that working for a non-outsourcing company is indeed much more pleasant in a way that you can observe, how your solution helps your colleagues in daily work. I realized how much inefficiency is still presenting in banks (many manual work in excel, poor programming skills of employees, no knowledge transfers etc.) Getting almost 2 years of experience in banking, I needed to get also experience in investment area to cover both sides of financial world.
+
+### Spändler IQAM Invest GmbH
+* Investment related activities instantly attracted my attention. I wanted to knew all, really, all possible, related to investment process.
+* Here was the first time I started to read scientific paters to execute my job in a proper way.
+* I had a project in portfolio optimization area. The task was to optimize a portfolio according to an investment strategy.
+* Here deep optimization knowledge were required. I did a great deal of research and significantly increased my understanding of portfolio optimization ( management) process.
+* One more time I had an opportunity to finish the project independently once a month presenting and discussing my results with my PhD colleagues.
+* Since the faramework was connected closely with factor investment and ESG scoring, I was able to understend in details these fields.
+
+That was exactly experience I was looking for! The job was perfect: programming, mathematics and finance. I finally find this combination and was absolutely convinced that it is my way for at least next 5-10 years! But, my wife got a job from Switzerland, so we decided to move.
+
+### Suva
+* In 2 words the task was to "bring innovations"
+* One of the projects was the most complicated project in my life. The task was to develop a portfolio optimization tool, which can calculate assets' weights based on historical performance data as well as portfolio managers' opinions regarding future price movement.
+* The rest 2 projects were to execute event study research project (relatively small project) and develop a tool which can show single constituents contribution to the total portfolio risk.
+* The important part is that I was reasponsible for the project architecture development, UI and server parts.
+* Data science part was to find, clean, organize data in a way to produce statistically meaningful results.
+* I developed programming skills, mastering R package creation, R Shiny applications development doing team code review and documentation implementing best practices in our solution.
+* Refreshing of my C# knowledge was also very useful
+* Working with MS SQL Server I also made a breakthrough in my data base skills. (scalar/table-valued functions, stored procedures etc.)
+* Optimization problems
+* Here a also get experience working with Bloomberg terminal.
