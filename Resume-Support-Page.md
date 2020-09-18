@@ -7,18 +7,18 @@ If you see a great CV with many different skills (especially hard skills) you in
 [CV pdf](https://github.com/PankoAliaksandr/Knowledge-DataBase-Soft/blob/master/Resume_Panko_Aliaksandr_310820.pdf)
 
 ## Programming skills:
-1. I have been already working with programming for 10 years: [BSU, AK, Lever]: 5Y + [Lever, WQU] 2.5Y + [WU,WQU,RBI,IQAM] 2Y + [Suva] 0.5Y
-2. R language: [WU,IQAM,RBI, WQU]: Financial data science coding, Reporting, Visualization, R Shiny user interaction:  3Y
+1. I have been already working with programming for 10 years: [BSU, AK, Lever]: 5Y + [Lever, WQU] 2.5Y + [WU,WQU,RBI,IQAM] 2Y + [Suva] 1Y
+2. R language: [WU, WQU, IQAM, RBI, Suva]: Financial data science coding, Reporting, Visualization, R Shiny user interaction:  3Y
 3. Python: [WQU, RBI]: OOP, Financial data science coding, Reporting, Visualization: 2.5Y
-4. SQL: [BSU,RBI,Leverx, Suva] Relation DB, Maintenance, UDF: scalar, table, stored procedures -> 2Y
-5. C#: [WQU,Suva]  OOP + SQL coding  -> 0.7Y
-6. VBA: [WQU,RBI] -> 0.5Y
+4. SQL: [BSU, Leverx, RBI, Suva] Relation DB, Maintenance, UDF: scalar, table, stored procedures -> 2Y
+5. C#: [WQU, Suva]  OOP + SQL coding  -> 0.7Y
+6. VBA: [WQU, RBI] -> 0.5Y
 7. C++, Java [BSU] OOP coding, algorithms -> 1.5Y
-8. Markdown, Latex [WU,WQU,IQAM] Reporting -> 2.5Y
+8. Markdown, Latex [WU, WQU, IQAM] Reporting -> 2.5Y
 9. ABAP [AK, Leverx] OOP coding + SQL -> 3.5Y
 10. PowerBI [RBI] Reporting -> 0.25Y
 11. Git [All my projects], version control [Leverx, Suva]
-12. OOP, clean efficient code [BSU,Leverx, WQU, Suva]
+12. OOP, clean efficient code [BSU, Leverx, WQU, Suva]
 
 ## Analytical Skills
 1. WU: Factor, TS, Fundamental, Statistical  Analysis, Investment Strategies, Econometrics, Financial Modeling, Portfoli Optimization, Asset Pricing, Equities, Derivatives, Fixed Income, Backtesting
