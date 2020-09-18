@@ -202,6 +202,69 @@ That was exactly experience I was looking for! The job was perfect: programming,
 * Here a also get experience working with Bloomberg terminal.
 
 # Personality
+## Strong sides:
+
+### Proactivity
+* I am constantly analysing what in my environment can be upgraded.
+* If I have noticed a problem I cannot let it remain, I must fix it ohterwise I feel not comfortable.
+* I believe in knowledge transfer and aimed at contribution and sharing. I am searching and creating opportunities to share knowledge with colleagues, try to educate and help people.
+
+Examples:
+1. Tutoring of pupil and students during my own education.
+2. In RBI a came up with 2 automation projects, which saves significant amount of time for my colleagues.
+3. In Suva I suggested my version of the project architecture, which was accepted and implemented.
+4. In Suva and RBI I brought code reviews and documentation processes.
+5. Being 19 years old I was in a russian summer camp as a group leader. My responsibility (as an employee) was to take care and manage a group of pupil, who were visitors of the camp. The camp top management failed to pay as a salary in time. Nobody from our older supervisors did anything valuable to help with this issue. I knew that my 18-years colleagues were highly dependent on this money. I had some savings, but I could not just stay away, so I decided to solve the problem myself. The next day, after I personally described the situation and asked the camp CEO to meet the obligations, we all received the money.
+
+### Reliable Independency
+If I promised to do smth, you can just forget about it. I will do the next steps:
+1. Clearly formulate the task (approve the formulation)
+2. Execute appropriate research and define the methodology based on the best practices
+3. Formulate the algorithm to solve the problem
+4. Choose the required tools (programming language, data base etc.)
+5. Develop the architecture
+6. Split the whole project into modules
+7. For each module think and write down all possible scenarios
+8. Execute the codding with version control and properly commenting the code
+9. Complete code review and testing
+10. Prepare excellent documentation
+11. Present the final solution to a team (make a workshop if required) and make sure the solution is in use.
+
+Examples: LeverX, RBI, IQAM, SUVA projects done with perfect quality, in time and independently.
+
+### Top quality of my results
+* Natural perfection forces me to deliver results with highest possible quality using resources I have.
+* When the resources are too limiting I am ready to work extra hours rather than release poor quality product.
+
+Examples: rewrite in RBI, in SUVA, I was the one who did reviews and prepared final presentations for a group tasks during both master's.
+
+### I am a quick learner
+* By nature I am very curious person. I want to know as much as possible about the world in details to understand how all the systems are working.
+* This required the ability to ask many questions and find the answers.
+* Searching answers and taking new challenges trained my to work hard, be focused and pick up all necessary knowledge quickly.
+* Additionally I have a couple of my private systems of information acquisition, analysing and systematization (knowledge data bases etc.)
+* Moreover, I have already found the field of my interest and build required background, this helpd a lot.
+
+Examples:
+1. I finished (in terms of hours) a bachelor and 3 master's programs
+2. My career path pushed me to study multiple programming languages
+3. 2 relocations helped me to study 2 new foreign languages.
+4. During my career I was working in many fairly different areas but always successfully completed any project I had in time with top quality.
+
+### Communication Skills
+* I invested much time in soft skills development
+* Managed several teams in different project
+* Mentoring students
+* I am open and honest person myself and appreciate my colleagues being honest and direct but still polite.
+* Regarding presentations, I believe that if you cannot explain what you did to 10-year kid, you need to work a bit more.
+* I am mastering the ability to explain difficult solutions and concepts in a understandable way.
+
+Examples:
+1. I Belarus I was a speaker for quite a long time, making presentations to pupils, students.
+2. Overall, over 3 years I was working as a tutor. BTW, all my students passed all the exams
+3. I read around 50 books covered at least to some extent this topic.
+4. I just enjoy presentations.
+
 ## Future views
 I would like to become a professional investor with deep and detailed understanding of financial market instruments, processes and businesses. 
 
@@ -216,11 +279,6 @@ I would like to become a professional investor with deep and detailed understand
 2. Help great people to make our world a better place. Investment is the most efficient tool for this.
 3. Educate people to create more "great" people
 
-## Strong sides:
-1. Responsibility, Reliability and Independency at work (If I promised to do smth, you can just forget about it)
-2. Planning and high quality of result (after me nothing should be redone)
-3. Aimed at contribution and sharing (I document all my activities and share knowledge with colleagues, try to educate and help people)
-4. I am a quick learner (hard work + curiosity + background)
 
 ## Weak sides:
 1. I need to see the final result and to complete projects until the end ( that is why I do not work anymore for outsource companies)
