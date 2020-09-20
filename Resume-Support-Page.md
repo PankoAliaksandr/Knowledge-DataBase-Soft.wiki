@@ -265,26 +265,33 @@ Examples:
 3. I read around 50 books covered at least to some extent this topic.
 4. I just enjoy presentations.
 
-## Future views
-I would like to become a professional investor with deep and detailed understanding of financial market instruments, processes and businesses. As the first and the most important step, risk management topic should be mastered in the smallest details. 
-
-    * Step 1: (1 year) structure all my knowledge and start doing CFA.
-    * Step 2: Get deeper knowledge of risk management best practices in the best financial institutions (become an expect in the area)
-    * Step 3: Get additional knowledge in blockchain and digital assets area, system and algorithmic trading.
-    * Step 4: Distribute my financial knowledge with the world/team, writing couple of publications and creating some kind of education platform. I believe people must know more about finance to make better financial decissions. Financial market increases overall world efficiency and I like it!
-    * Step 5: Check SRI area more precisely.
-
 ## My mission
 1. Increase overall efficiency. Automation and work in financial industry fit perfetly! Idealy, financial market reallocates the money in a way that only the most efficient companies survive.
 2. Help great people to make our world a better place. Complicated challenging projects this is where I can add the most value.
 3. Educate people to create more "great" people.
 
-## Weak sides:
-1. I need to see the final result and to complete projects until the end ( that is why I do not work anymore for outsource companies)
-2. I have some boss and team expectations:
-   * Hard-working (not lazy)
-   * Quality oriented (I do not like when brilliants come together with a piece of shit. In this case I must redo this part of process)
-   * Respectful (I like a flat structure and it is important for me to see the tolerance to my German language imperfection. this is 3rd language and I am still studing it)
-   * Share knowledge and support each other. 
-3. I have to see prospects and must have development possibilities at work. I assume that a company also invest at least a bit in its employees (not just paying a salary)
+## Future views: 2 years horizon
+I am a big fan of consistent and coherent structures. First of all, I want to finish all my knowledge systematization process. This activity consists of 3 topics:
+1. Programming
+2. Maths
+3. Finance
+
+### Programming
+In programming I am already quite experienced, so I am searching for opportunities to have more senior programming tasks like architecture development, project management responsibilities and\or challenging algorithmic tasks (of course, I will be also glad to implement everything from the list above).
+Taks examples: Create an application for risk modeling
+
+### Maths
+I am looking forward to have opportunities to apply statistics, probability and econometrics in risk modeling and asset pricing. This includes mastering and applying probability distributions, hypothesis testing, modeling itself, research activities, simulations. Simply speaking, I covered many mathimatical concepts during my education, now I want to deeply understand and apply them in practice.
+Task example: Select the required financial risk model, estimate it's paramteres, backtest it, apply and make conclutions.
+Quite possible target is FRM sertification.
+
+### Finance
+The ultimate goal it to deeply understand all the processes on the financial market. This involves: all players roles and services, investment strategies and instruments, all the relevant regulations and reasons they appeared, fundamental analysis and supervisor activities. Investment activity is covered by my own trading and my 1.5-years experience in investment area.
+
+Target: CFA Level 3. I have been started CFA sertification by my own initiative and will complete it under any circumstances.
+
+## Weaknesses:
+1. I must understand why exactly I have to do smth. For years I have been training myself not to start implementation untill I prove that the task is indeed required and an efficient algorithm is developed. Normally, it takes relatively little time and then saves much-much more. That is why army principals are definitely not for me.
+2. I need to see the final result and to complete projects until the end (that is why I do not work for outsource companies anymore). Otherwise, I have feeling that I did smth with poor quality and I hate this feeling.
+3. Respectful and polite environment is vital for me. I respect myself and others and cannot just ignore something going wrong. I cannot work in a toxic workplace.
 4. I can work intensively, independently or in a team, doing very complicated projects, but routine tasks kill my motivation very fast, making such tasks the most difficult and unpleasant for me.
